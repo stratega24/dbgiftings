@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — DB Giftings | Get a Quote for Corporate Gifts</title>
+  <meta name="description" content="Contact DB Giftings for corporate gifting enquiries, custom branding quotes, and bulk orders. Based in Mumbai, Maharashtra. Email: dbgiftings@gmail.com" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>" />
+</head>
+<body>
+
+  <!-- Loading Overlay -->
+  <div class="loader-overlay" id="loader">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav-overlay" id="nav-overlay"></div>
+
+  <!-- ── HEADER ── -->
+  <header class="header scrolled" id="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-db">DB</span> Giftings
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="contact.html" class="nav-link nav-cta active">Contact Us</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ── PAGE HERO ── -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>Have a question or ready to place an order? We'd love to hear from you. Reach out and let's get started.</p>
+      <div class="page-hero-breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>Contact Us</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT SECTION ── -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Contact Information Panel -->
+        <div class="contact-info reveal-left">
+          <h3>Get in Touch</h3>
+          <p>We're here to help you find the perfect corporate gifts. Reach out through any channel below or use the form, and we'll get back to you promptly.</p>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📧</div>
+            <div class="contact-detail-text">
+              <h4>Email Us</h4>
+              <p><a href="mailto:dbgiftings@gmail.com">dbgiftings@gmail.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📍</div>
+            <div class="contact-detail-text">
+              <h4>Our Location</h4>
+              <p>Mumbai, Maharashtra, India</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">⏰</div>
+            <div class="contact-detail-text">
+              <h4>Business Hours</h4>
+              <p>Monday – Saturday: 10:00 AM – 7:00 PM<br/>Sunday: Closed</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">💬</div>
+            <div class="contact-detail-text">
+              <h4>Response Time</h4>
+              <p>We typically respond within 24 hours on business days.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-card reveal-right">
+          <h3>Send Us a Message</h3>
+          <p>Fill out the form below and our team will get back to you shortly.</p>
+
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Full Name <span class="required">*</span></label>
+              <input type="text" id="contact-name" class="form-input" placeholder="Enter your full name" required />
+              <span class="form-error-msg" id="error-name"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email Address <span class="required">*</span></label>
+              <input type="email" id="contact-email" class="form-input" placeholder="you@company.com" required />
+              <span class="form-error-msg" id="error-email"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-phone">Phone Number</label>
+              <input type="tel" id="contact-phone" class="form-input" placeholder="+91 98XXX XXXXX" />
+              <span class="form-error-msg" id="error-phone"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Your Message <span class="required">*</span></label>
+              <textarea id="contact-message" class="form-input" placeholder="Tell us about your gifting requirements..." required></textarea>
+              <span class="form-error-msg" id="error-message"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit-btn">
+              Send Enquiry <span class="btn-icon">→</span>
+            </button>
+          </form>
+
+          <!-- Success Message (hidden by default) -->
+          <div id="form-success" style="display:none; text-align:center; padding:40px 0;">
+            <div style="font-size:3rem; margin-bottom:16px;">✅</div>
+            <h3 style="font-family: var(--font-heading); font-size:1.4rem; color:var(--primary); margin-bottom:12px;">Thank You! We've Received Your Message.</h3>
+            <p style="color:var(--text-light); margin-bottom:24px; line-height:1.8;">We will contact you within the next <strong style="color:var(--primary);">24 to 48 hours</strong>. If we somehow miss to answer you, please write us at <a href="mailto:dbgiftings@gmail.com" style="color:var(--accent); font-weight:600;">dbgiftings@gmail.com</a></p>
+            <button class="btn btn-outline" onclick="location.reload()">Send Another Enquiry</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MAP / LOCATION BANNER ── -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Our Presence</span>
+        <h2 class="section-title">Based in Mumbai, Serving Pan-India</h2>
+        <div class="gold-divider"></div>
+        <p class="section-subtitle">
+          While we're headquartered in Mumbai, Maharashtra, we serve corporate clients across India with reliable shipping and logistics support.
+        </p>
+      </div>
+
+      <div class="mv-grid reveal-stagger">
+        <div class="mv-card">
+          <div class="mv-icon">🚚</div>
+          <h3>Pan-India Delivery</h3>
+          <p>We ship corporate gifts to all major cities across India. Bulk orders? We handle end-to-end logistics including packaging, labeling, and delivery to multiple locations.</p>
+        </div>
+        <div class="mv-card">
+          <div class="mv-icon">🤝</div>
+          <h3>Personalized Consultation</h3>
+          <p>Not sure what to gift? Our team provides one-on-one consultation to help you choose the right products, branding options, and packaging that aligns with your brand.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA BANNER ── -->
+  <section class="cta-banner">
+    <div class="container reveal">
+      <h2>Prefer to Email Directly?</h2>
+      <p>Drop us a line anytime and we'll respond within 24 hours.</p>
+      <a href="mailto:dbgiftings@gmail.com" class="btn btn-gold">
+        dbgiftings@gmail.com <span class="btn-icon">✉</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-db">DB</span> Giftings
+          </a>
+          <p>
+            Premium corporate gifting solutions based in Mumbai. We help businesses make lasting impressions through thoughtfully curated gifts and custom branding.
+          </p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Products</h4>
+          <div class="footer-links">
+            <a href="products.html">Diaries</a>
+            <a href="products.html">Custom Mugs</a>
+            <a href="products.html">Premium Pens</a>
+            <a href="products.html">Gift Hampers</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item">
+            <span>📧</span>
+            <div>
+              <a href="mailto:dbgiftings@gmail.com">dbgiftings@gmail.com</a>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <span>📍</span>
+            <div>Mumbai, Maharashtra, India</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 DB Giftings. All rights reserved.</span>
+        <span>Crafted with ❤️ in Mumbai</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

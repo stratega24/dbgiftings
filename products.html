@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — DB Giftings | Corporate Gifts, Diaries, Mugs, Pens &amp; More</title>
+  <meta name="description" content="Browse DB Giftings' premium product catalog — diaries, mugs, pens, umbrellas, bags, pen stands, corporate gift hampers, and customized branding items. Enquire now!" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>" />
+</head>
+<body>
+
+  <!-- Loading Overlay -->
+  <div class="loader-overlay" id="loader">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav-overlay" id="nav-overlay"></div>
+
+  <!-- ── HEADER ── -->
+  <header class="header scrolled" id="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-db">DB</span> Giftings
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="products.html" class="nav-link active">Products</a>
+        <a href="contact.html" class="nav-link nav-cta">Contact Us</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ── PAGE HERO ── -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Our Products</h1>
+      <p>Explore our curated collection of premium corporate gifts — each designed to impress and built to last.</p>
+      <div class="page-hero-breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>Products</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PRODUCTS SECTION ── -->
+  <section class="section">
+    <div class="container">
+      <!-- Section Header -->
+      <div class="section-header reveal">
+        <span class="section-label">Explore Categories</span>
+        <h2 class="section-title">Premium Corporate Gift Collection</h2>
+        <div class="gold-divider"></div>
+        <p class="section-subtitle">
+          From everyday essentials to luxury hampers, find the perfect gift for every occasion and budget.
+        </p>
+      </div>
+
+      <!-- Category Filter -->
+      <div class="product-filter reveal">
+        <button class="filter-btn active" data-category="all">All Products</button>
+        <button class="filter-btn" data-category="diaries">Diaries</button>
+        <button class="filter-btn" data-category="mugs">Mugs</button>
+        <button class="filter-btn" data-category="pens">Pens</button>
+        <button class="filter-btn" data-category="umbrellas">Umbrellas</button>
+        <button class="filter-btn" data-category="bags">Bags</button>
+        <button class="filter-btn" data-category="penstands">Pen Stands</button>
+        <button class="filter-btn" data-category="hampers">Hampers</button>
+        <button class="filter-btn" data-category="branding">Branding</button>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="products-grid reveal-stagger">
+
+        <!-- ── Diaries ── -->
+        <div class="product-card" data-category="diaries">
+          <div class="product-card-img">
+            <img src="images/product-diaries.png" alt="Premium Corporate Diaries" />
+            <span class="product-card-badge">Popular</span>
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Diaries</span>
+            <h3>Premium Leather Diaries</h3>
+            <p>Elegant leather-bound diaries with gold foil stamping. Perfect for executive gifts and daily planners.</p>
+            <a href="#" class="btn btn-primary btn-sm enquire-btn" data-product="Premium Leather Diaries">
+              Enquire Now <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="diaries">
+          <div class="product-card-img">
+            <img src="images/product-diaries.png" alt="Custom Branded Notebooks" />
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Diaries</span>
+            <h3>Custom Branded Notebooks</h3>
+            <p>Hardcover and softcover notebooks with company logo embossing. Available in multiple sizes and colors.</p>
+            <a href="#" class="btn btn-primary btn-sm enquire-btn" data-product="Custom Branded Notebooks">
+              Enquire Now <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- ── Mugs ── -->
+        <div class="product-card" data-category="mugs">
+          <div class="product-card-img">
+            <img src="images/product-mugs.png" alt="Ceramic Coffee Mugs" />
+            <span class="product-card-badge">Best Seller</span>
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Mugs</span>
+            <h3>Custom Ceramic Mugs</h3>
+            <p>High-quality ceramic mugs with full-color printing. Microwave and dishwasher safe. Ideal for office use.</p>
+            <a href="#" class="btn btn-primary btn-sm enquire-btn" data-product="Custom Ceramic Mugs">
+              Enquire Now <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="mugs">
+          <div class="product-card-img">
+            <img src="images/product-mugs.png" alt="Insulated Travel Mugs" />
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Mugs</span>
+            <h3>Insulated Travel Mugs</h3>
+            <p>Stainless steel travel mugs with vacuum insulation. Keep beverages hot or cold for hours with branded finishes.</p>
+            <a href="#" class="btn btn-primary btn-sm enquire-btn" data-product="Insulated Travel Mugs">
+              Enquire Now <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- ── Pens ── -->
+        <div class="product-card" data-category="pens">
+          <div class="product-card-img">
+            <img src="images/product-pens.png" alt="Executive Metal Pens" />
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Pens</span>
+            <h3>Executive Metal Pens</h3>
+            <p>Premium metal ballpoint pens with laser engraving. Elegant matte and glossy finishes for a professional touch.</p>
+            <a href="#" class="btn btn-primary btn-sm enquire-btn" data-product="Executive Metal Pens">
+              Enquire Now <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="pens">
+          <div class="product-card-img">
+            <img src="images/product-pens.png" alt="Branded Pen Gift Sets" />
+            <span class="product-card-badge">Premium</span>
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Pens</span>
+            <h3>Branded Pen Gift Sets</h3>
+            <p>Luxury pen sets in premium gift boxes. Includes ballpoint and rollerball options with custom engraving.</p>
+            <a href="#" class="btn btn-primary btn-sm enquire-btn" data-product="Branded Pen Gift Sets">
+              Enquire Now <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- ── Umbrellas ── -->
+        <div class="product-card" data-category="umbrellas">
+          <div class="product-card-img">
+            <img src="images/product-umbrellas.png" alt="Corporate Branded Umbrellas" />
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Umbrellas</span>
+            <h3>Corporate Branded Umbrellas</h3>
+            <p>Durable auto-open umbrellas with full-panel logo printing. Available in compact and golf sizes.</p>
+            <a href="#" class="btn btn-primary btn-sm enquire-btn" data-product="Corporate Branded Umbrellas">
+              Enquire Now <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="umbrellas">
+          <div class="product-card-img">
+            <img src="images/product-umbrellas.png" alt="Premium Folding Umbrellas" />
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Umbrellas</span>
+            <h3>Premium Folding Umbrellas</h3>
+            <p>Compact, windproof folding umbrellas with custom branding. Lightweight and perfect for on-the-go professionals.</p>
+            <a href="#" class="btn btn-primary btn-sm enquire-btn" data-product="Premium Folding Umbrellas">
+              Enquire Now <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- ── Bags ── -->
+        <div class="product-card" data-category="bags">
+          <div class="product-card-img">
+            <img src="images/product-bags.png" alt="Executive Laptop Bags" />
+            <span class="product-card-badge">Popular</span>
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Bags</span>
+            <h3>Executive Laptop Bags</h3>
+            <p>Premium laptop bags with padded compartments, multiple pockets, and custom logo embroidery. Fits up to 15.6" laptops.</p>
+            <a href="#" class="btn btn-primary btn-sm enquire-btn" data-product="Executive Laptop Bags">
+              Enquire Now <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="bags">
+          <div class="product-card-img">
+            <img src="images/product-bags.png" alt="Branded Tote Bags" />
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Bags</span>
+            <h3>Branded Tote &amp; Backpacks</h3>
+            <p>Eco-friendly canvas totes and professional backpacks with screen-printed or embroidered branding.</p>
+            <a href="#" class="btn btn-primary btn-sm enquire-btn" data-product="Branded Tote & Backpacks">
+              Enquire Now <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- ── Pen Stands ── -->
+        <div class="product-card" data-category="penstands">
+          <div class="product-card-img">
+            <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=600&h=400&fit=crop" alt="Wooden Pen Stands" />
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Pen Stands</span>
+            <h3>Wooden Desk Pen Stands</h3>
+            <p>Handcrafted wooden pen stands with card holder slots. Engraved with company logo for a refined desk accessory.</p>
+            <a href="#" class="btn btn-primary btn-sm enquire-btn" data-product="Wooden Desk Pen Stands">
+              Enquire Now <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="penstands">
+          <div class="product-card-img">
+            <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&h=400&fit=crop" alt="Acrylic Pen Stands" />
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Pen Stands</span>
+            <h3>Acrylic Multi-Pen Holders</h3>
+            <p>Modern acrylic pen holders with sleek designs. Crystal clear finish with UV-printed logo branding.</p>
+            <a href="#" class="btn btn-primary btn-sm enquire-btn" data-product="Acrylic Multi-Pen Holders">
+              Enquire Now <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- ── Gift Hampers ── -->
+        <div class="product-card" data-category="hampers">
+          <div class="product-card-img">
+            <img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?w=600&h=400&fit=crop" alt="Premium Gift Hampers" />
+            <span class="product-card-badge">Luxury</span>
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Gift Hampers</span>
+            <h3>Premium Corporate Hampers</h3>
+            <p>Luxuriously curated gift hampers with gourmet treats, premium accessories, and personalized packaging.</p>
+            <a href="#" class="btn btn-primary btn-sm enquire-btn" data-product="Premium Corporate Hampers">
+              Enquire Now <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="hampers">
+          <div class="product-card-img">
+            <img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?w=600&h=400&fit=crop" alt="Festival Gift Hampers" />
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Gift Hampers</span>
+            <h3>Festival &amp; Celebration Hampers</h3>
+            <p>Specially themed hampers for Diwali, Christmas, New Year, and other celebrations. Custom options available.</p>
+            <a href="#" class="btn btn-primary btn-sm enquire-btn" data-product="Festival & Celebration Hampers">
+              Enquire Now <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- ── Customized Branding Items ── -->
+        <div class="product-card" data-category="branding">
+          <div class="product-card-img">
+            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600&h=400&fit=crop" alt="Branded Merchandise" />
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Custom Branding</span>
+            <h3>Branded Merchandise Kit</h3>
+            <p>Complete branding kits including T-shirts, caps, lanyards, keychains, and badges — all custom printed with your logo.</p>
+            <a href="#" class="btn btn-primary btn-sm enquire-btn" data-product="Branded Merchandise Kit">
+              Enquire Now <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="branding">
+          <div class="product-card-img">
+            <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?w=600&h=400&fit=crop" alt="Custom Promotional Items" />
+            <span class="product-card-badge">Custom</span>
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Custom Branding</span>
+            <h3>Custom Promotional Items</h3>
+            <p>Unique promotional items tailored to your campaign — USB drives, phone stands, coasters, and more with full branding.</p>
+            <a href="#" class="btn btn-primary btn-sm enquire-btn" data-product="Custom Promotional Items">
+              Enquire Now <span class="btn-icon">→</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA BANNER ── -->
+  <section class="cta-banner">
+    <div class="container reveal">
+      <h2>Can't Find What You're Looking For?</h2>
+      <p>We offer custom sourcing and branding for virtually any corporate gift. Tell us your requirements!</p>
+      <a href="contact.html" class="btn btn-gold">
+        Request a Custom Quote <span class="btn-icon">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-db">DB</span> Giftings
+          </a>
+          <p>
+            Premium corporate gifting solutions based in Mumbai. We help businesses make lasting impressions through thoughtfully curated gifts and custom branding.
+          </p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Products</h4>
+          <div class="footer-links">
+            <a href="products.html">Diaries</a>
+            <a href="products.html">Custom Mugs</a>
+            <a href="products.html">Premium Pens</a>
+            <a href="products.html">Gift Hampers</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item">
+            <span>📧</span>
+            <div>
+              <a href="mailto:dbgiftings@gmail.com">dbgiftings@gmail.com</a>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <span>📍</span>
+            <div>Mumbai, Maharashtra, India</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 DB Giftings. All rights reserved.</span>
+        <span>Crafted with ❤️ in Mumbai</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
